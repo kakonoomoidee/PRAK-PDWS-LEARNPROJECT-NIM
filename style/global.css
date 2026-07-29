@@ -1,16 +1,34 @@
 /*element call for styling*/
 body {
   background-color: brown;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 /*class call for styling*/
 .form-card {
   background-color: white;
-  width: 400px;
-  height: 400px;
+  width: 450px;
   margin: auto;
-  margin-top: 100px;
+  margin-top: 50px;
+  padding: 20px;
   border-radius: 10px;
+}
+
+/*contoh Flexbox*/
+.name-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.name-group div {
+  flex: 1;
+}
+
+/*contoh Grid*/
+form {
+  display: grid;
+  gap: 15px;
 }
 
 /*specific element on class or element call for styling*/
@@ -18,10 +36,27 @@ body {
   color: brown;
 }
 
-/*id call for styling*/
-#nama {
-  width: 300px;
-  height: 30px;
+/*styling semua input*/
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
   border-radius: 5px;
   border: 1px solid #af719d;
+  box-sizing: border-box;
+}
+
+/*button*/
+button {
+  background-color: brown;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #7a2d2d;
 }
